@@ -1,0 +1,17 @@
+# Local environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Preserve tracked event/demo assets; ignore new local databases and QA exports.
+*.sqlite3
+*.sqlite3-*
+data/exports/
+instance/
